@@ -25,7 +25,7 @@
 | Project | What it does | Built with |
 |---|---|---|
 | 📈 **[CRM Pipeline Forecast](https://github.com/luislarrinaga1/crm-pipeline-forecast)** | Took 8,800 B2B sales deals from raw CSVs to a calibrated win-probability model and a 2-page Power BI dashboard: a $3.13M weighted forecast vs. a $4.97M raw pipeline, rep scorecards, and 3 recommendations | SQL Server · Python (scikit-learn) · Power Query · Power BI |
-| 🛒 **[Checkout-Intelligence](https://github.com/luislarrinaga1/checkout-intelligence-bi)** | Dug into a retail dataset to find where the money comes from: revenue by country, top products, basket size, revenue per customer, monthly trends | SQL Server · Python · Jupyter |
+| 🛒 **[Checkout-Intelligence](https://github.com/luislarrinaga1/checkout-intelligence-bi)** | Dug into 22K retail invoices (£9.95M revenue) to find where the money comes from: the top 20% of customers drive 75.7% of revenue, and Thursday leads on order volume, not order size | SQL Server · Python · Jupyter |
 
 <!--
 | 📊 **[Daily Business Questions](LINK-TO-REPO)** | A growing collection of real business questions, each one taken from raw data to recommendation | SQL · Python · Excel · Power BI · Tableau |
